@@ -5,3 +5,4 @@ fastcoref==2.1.6
 torch==2.3.1
 transformers==4.30.2
 datasets==2.19.1
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
