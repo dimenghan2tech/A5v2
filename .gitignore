@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.cache/
+*.log
+streamlit.out.log
+streamlit.err.log
